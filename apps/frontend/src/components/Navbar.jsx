@@ -31,8 +31,9 @@ function Navbar({ openSidebar, setOpenSidebar }) {
         setShowMenu(false);
     };
     useEffect(() => {
+        if(!user) return;
         fetchNotifications();
-    }, [fetchNotifications])
+    }, [fetchNotifications, user])
     useEffect(() => {
         if (!socket) return;
 
