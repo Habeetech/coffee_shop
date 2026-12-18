@@ -9,7 +9,7 @@ import http from "http";
 
 const PORT = process.env.PORT || 3000;
 const dbURI = process.env.NODE_ENV === "test" ?
-    process.env.MONGODB_TEST_URI : process.env.MONGODB_URI_PROD; //MONGODB_URI_PROD or MONGODB_URI
+    process.env.MONGODB_TEST_URI : process.env.MONGODB_URI;
 
 
 const server = http.createServer(app);
