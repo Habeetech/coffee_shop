@@ -43,8 +43,15 @@ const useOptionsStore = create(
     }),
     {
       name: "options",
+      partialize: (state) => ({
+        options: state.options,
+        lastFetched: state.lastFetched,
+      }),
       onRehydrateStorage: () => (state) => {
-        if (state) state.setHasHydrated(true);
+        if (state) {
+          state.setHasHydrated(true);
+          state.isLoading = false;
+        }
       },
     }
   )

@@ -27,8 +27,8 @@ function HomePage() {
                 
                 <div className="welcome-text">
                     <p>Start your day with an excellent cup of coffee expertly crafted by our highly skilled Barista.
-                        Have it hot, cold, swap the milk, add syrups or sauces to suite your pallete.
-                        Accompany it with hot sandwiches and sweet treats, buscuit and impulses.
+                        Have it hot, cold, swap the milk, add syrups or sauces to suit your palate.
+                        Accompany it with hot sandwiches and sweet treats, biscuit and impulses.
                         We've got you covered from every end.
                     </p>
                 </div>
